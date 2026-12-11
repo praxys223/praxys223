@@ -1,4 +1,4 @@
-# Hi, I'm <Name> 👋
+# Hi, I'm <Name> Evgeny Dudnik
 
 **Full-Stack Developer in training** at [CyberBionic Systematics](https://edu.cbsystematics.com/).
 I build web apps from front to back and I'm looking for my first **Internship / Junior** role.
